@@ -1,1 +1,1 @@
-ER-диаграмма
+https://app.diagrams.net
